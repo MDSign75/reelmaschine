@@ -1,0 +1,12 @@
+{
+  "_hinweis": "Marken-Einstellungen. Unter logos steht je Logo ein Name und die Datei (PNG mit transparentem Hintergrund, im Ordner marke). Jeder Name erscheint im Fenster als Auswahl, dazu kommt 'Kein Logo'. orange ist die Akzentfarbe fuer Untertitel, Abspann und Lichtschein.",
+  "logo": "marke/logo-beispiel.png",
+  "logos": {
+    "standard": "marke/logo-beispiel.png"
+  },
+  "orange": [243, 147, 38],
+  "hintergrund_oben": [28, 28, 30],
+  "hintergrund_unten": [12, 12, 14],
+  "schrift": "C:/Windows/Fonts/bahnschrift.ttf",
+  "schrift_reserve": "C:/Windows/Fonts/segoeuib.ttf"
+}
